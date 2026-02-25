@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright's Productions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(8px);
+    z-index:1000;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-container img{
+    height:50px;
+}
+
+.logo-text{
+    font-weight:800;
+    font-size:22px;
+    color:red;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav ul li:hover{
+    color:red;
+}
+
+/* HERO SECTION */
+.hero{
+    position:relative;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+}
+
+.hero video{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.7), black);
+    z-index:-1;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:800;
+}
+
+.hero-content span{
+    color:red;
+}
+
+.tagline{
+    margin-top:20px;
+    font-family:'Pacifico',cursive;
+    font-size:32px;
+}
+
+.paint-stroke{
+    margin:20px auto;
+    width:250px;
+    height:8px;
+    background:red;
+    border-radius:20px;
+    box-shadow:0 0 20px red;
+}
+
+/* SERVICES */
+.services{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.services h2{
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#111;
+    padding:40px;
+    width:300px;
+    border-radius:20px;
+    transition:0.4s;
+    border:1px solid rgba(255,0,0,0.2);
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 0 30px rgba(255,0,0,0.4);
+}
+
+.card h3{
+    color:red;
+    margin-bottom:20px;
+}
+
+/* CONTACT */
+.contact{
+    padding:100px 10%;
+    text-align:center;
+    background:#0d0d0d;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+.contact a{
+    display:block;
+    margin:15px 0;
+    color:red;
+    font-size:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:40px;
+    background:black;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo-container">
+        <img src="tez-logo.png" alt="Bright's Productions Logo">
+        <div class="logo-text">BRIGHT'S PRODUCTIONS</div>
+    </div>
+
+    <ul>
+        <li>Home</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li><a href="#contact" style="color:white; text-decoration:none;">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <video autoplay muted loop>
+        <source src="https://cdn.coverr.co/videos/coverr-filming-a-scene-5172/1080p.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>We Create <span>Visual Power</span></h1>
+        <div class="tagline">Keeping It Reel</div>
+        <div class="paint-stroke"></div>
+    </div>
+</section>
+
+<section class="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Commercial Filming</h3>
+            <p>High-end ad production that captures attention instantly.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cinematic Editing</h3>
+            <p>Professional storytelling through sharp, creative editing.</p>
+        </div>
+
+        <div class="card">
+            <h3>Brand Visuals</h3>
+            <p>We transform brands into powerful visual experiences.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <a href="https://wa.me/254703746674" target="_blank">
+        📱 Find us on WhatsApp: 0703746674
+    </a>
+
+    <a href="mailto:tezbright@gmail.com">
+        📧 Email: tezbright@gmail.com
+    </a>
+</section>
+
+<footer>
+    © 2026 Bright's Productions | Keeping It Reel 🎬
+</footer>
+
+</body>
+</html>
